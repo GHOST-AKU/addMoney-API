@@ -1,0 +1,24 @@
+addMoney API — Licensing Notice
+
+Copyright (c) 2026 GHOST-AKU (project material to the extent owned by the adopting rights holder).
+
+For the source code, documentation, configuration and other project material
+in this revision that the adopting rights holder is entitled to license,
+permissions granted under the accompanying Artistic License 2.0 (LICENSE)
+are expressly subject to the No Anthropic Addendum, Version 1.0 (NAA-1.0),
+reproduced in LICENSE-NAA. Read these terms together; the Addendum controls
+in case of conflict to the extent permitted by applicable law. These are
+combined terms, not alternative licenses.
+
+The original Artistic License 2.0 text is preserved unmodified in LICENSE.
+The combined terms are source-available, not an OSI-approved open-source
+license. Existing independent grants, including permissions under earlier
+revisions, are not revoked by this notice. Third-party material remains
+subject to its applicable license.
+
+The addendum document itself is separately governed by MITNC-1.0
+(LICENSE-NAA-TEXT); NOTICE-NAA preserves its source and attribution.
+Those companion documents are not an alternative license for addMoney API.
+
+In redistributions under the combined terms, retain this NOTICE, LICENSE,
+LICENSE-NAA, LICENSE-NAA-TEXT, NOTICE-NAA and other applicable notices.

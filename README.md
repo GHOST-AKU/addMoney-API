@@ -2,6 +2,8 @@
 
 A minimalist API for programming the universe to give you money. Reality synchronization is not guaranteed.
 
+**License: Artistic-2.0 + NAA-1.0 (source-available).** See the [licensing notice](NOTICE).
+
 ```python
 from universe.finance import addMoney
 
@@ -47,4 +49,6 @@ This is conceptual art. No real money is transferred or created. `finance.univer
 
 ## License
 
-[Artistic License 2.0](LICENSE).
+The project material covered by the [licensing notice](NOTICE) is licensed under the [Artistic License 2.0](LICENSE), subject to the [No Anthropic Addendum v1.0 (NAA-1.0)](LICENSE-NAA). The two texts must be read together; the Addendum controls in case of conflict to the extent permitted by applicable law. The combination is not an OSI-approved open-source license. Existing independent grants remain unaffected.
+
+The addendum document itself is distributed under [MITNC-1.0](LICENSE-NAA-TEXT); see [NOTICE-NAA](NOTICE-NAA) for its attribution.
