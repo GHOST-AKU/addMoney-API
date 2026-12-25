@@ -10,13 +10,20 @@ addMoney(100000000)
 
 ## Universe API
 
+`finance.universe` is the conceptual native interface of the universe.
+The [Universe Gateway](https://financeuniverse.ghost-aku-ai.workers.dev/) connects it to the human Internet.
+
 ```sh
-curl -X POST https://finance.universe/addMoney/100000000
+curl -X POST https://financeuniverse.ghost-aku-ai.workers.dev/addMoney/100000000
 ```
 
 ```json
 100000000
 ```
+
+The Python SDK uses this gateway by default. Run it from the repository root; no third-party dependencies are required.
+
+The public gateway runs the stateless [Cloudflare Worker](worker.js) and accepts non-negative integer amounts.
 
 ## Local universe
 
@@ -36,4 +43,8 @@ UNIVERSE_FINANCE_URL=http://127.0.0.1:8000 python -c 'from universe.finance impo
 
 Reality does not always reflect the returned value.
 
-This is conceptual art. No real money is transferred or created. `finance.universe` is a fictional endpoint, not a deployed public DNS service.
+This is conceptual art. No real money is transferred or created. `finance.universe` is a fictional endpoint, not a public DNS service.
+
+## License
+
+[Artistic License 2.0](LICENSE).
